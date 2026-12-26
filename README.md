@@ -8,12 +8,13 @@
 
 # <u>ABOUT ME</u>
 <p>
-Kingsley Xelo is a BScHons(Computer Science) student and aspiring DevSecOps & Cloud Security Engineer focused on building secure, scalable, and resilient cloud systems. With a growing foundation in cybersecurity, cloud computing, and software development, he is passionate about protecting digital infrastructure and integrating security into every stage of the development lifecycle. 
-  
-🔐 DevSecOps & Secure Software Development
-☁️ Cloud Security & Infrastructure
-🛡️ Cybersecurity & Threat Detection
-⚙️ Automation & CI/CD Pipelines
+Kingsley Xelo is a Computer Science graduate with a BSc Honours in Computer Science, focused on software engineering, cybersecurity, cloud computing, and intelligent systems. He is passionate about building secure, scalable, and reliable software solutions while exploring how emerging technologies can solve real-world problems. His interests span secure software development, DevSecOps, cloud infrastructure, artificial intelligence, and data-driven systems, with a growing focus on integrating security throughout the software development lifecycle.
+
+🔐 **DevSecOps & Secure Software Engineering**  
+☁️ **Cloud Computing & Infrastructure Security**  
+🛡️ **Cybersecurity & Threat Detection**  
+⚙️ **Automation, CI/CD & Software Development**  
+🤖 **Artificial Intelligence & Data Science**
 </p>
 
 <p align="center">
@@ -27,25 +28,6 @@ Kingsley Xelo is a BScHons(Computer Science) student and aspiring DevSecOps & Cl
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="4px" />
-</p>
-
-# <u>ACTIVITY OVERVIEW</u>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Kingsleyxelo&theme=github-light&bg_color=ffffff&hide_border=true&area=true&color=4D96FF&line=4D96FF&point=4D96FF"
-    alt="Kingsleyxelo's GitHub Activity Graph"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png"
-    alt="Rainbow separator"
-    width="100%"
-    height="4"
-  />
 </p>
 
 # <u>PROFILE SUMMARY</u>
