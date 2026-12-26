@@ -32,11 +32,20 @@ Kingsley Xelo is a BScHons(Computer Science) student and aspiring DevSecOps & Cl
 # <u>ACTIVITY OVERVIEW</u>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kingsleyxelo&theme=github-light&bg_color=ffffff&hide_border=true&area=true&color=4D96FF&line=4D96FF&point=4D96FF" width="800" height="300" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Kingsleyxelo&theme=github-light&bg_color=ffffff&hide_border=true&area=true&color=4D96FF&line=4D96FF&point=4D96FF"
+    alt="Kingsleyxelo's GitHub Activity Graph"
+    width="100%"
+  />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="4px" />
+  <img
+    src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png"
+    alt="Rainbow separator"
+    width="100%"
+    height="4"
+  />
 </p>
 
 # <u>PROFILE SUMMARY</u>
