@@ -23,7 +23,7 @@ Kingsley Xelo is a Computer Science graduate with a BSc Honours in Computer Scie
 
 # <u>TECH STACK</u>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js,aws,docker,git,postgresql,github,linux,spring" alt="tech icons"/>
+  <img src="https://skillicons.dev/icons?i=java,python,js,docker,git,postgresql,github,linux,spring" alt="tech icons"/>
 </p>
 
 <p align="center">
